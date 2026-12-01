@@ -1,0 +1,7 @@
+C:\Users\Ilzar_LG_Gram\source\repos\ConsoleApp106\ConsoleApp106\bin\Debug\ConsoleApp106.exe.config
+C:\Users\Ilzar_LG_Gram\source\repos\ConsoleApp106\ConsoleApp106\bin\Debug\ConsoleApp106.exe
+C:\Users\Ilzar_LG_Gram\source\repos\ConsoleApp106\ConsoleApp106\bin\Debug\ConsoleApp106.pdb
+C:\Users\Ilzar_LG_Gram\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\ConsoleApp106.csproj.AssemblyReference.cache
+C:\Users\Ilzar_LG_Gram\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\ConsoleApp106.csproj.CoreCompileInputs.cache
+C:\Users\Ilzar_LG_Gram\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\ConsoleApp106.exe
+C:\Users\Ilzar_LG_Gram\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\ConsoleApp106.pdb
