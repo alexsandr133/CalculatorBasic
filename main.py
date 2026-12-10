@@ -1,78 +1,79 @@
-# Импортируем класс CharacterBuilder из модуля character_builder.py
-# CharacterBuilder используется для пошагового создания персонажей
-from character_builder import CharacterBuilder
-# Импортируем класс CharacterDirector из модуля character_builder.py
-# CharacterDirector содержит готовые шаблоны для создания персонажей
-from character_builder import CharacterDirector
-# Импортируем перечисление CharacterClass из модуля character_builder.py
-# CharacterClass содержит типы классов персонажей (воин, маг, лучник)
-from character_builder import CharacterClass
-# Выводим разделительную линию из 50 знаков "="
-# print() выводит текст в консоль
-# "*50" означает повторить символ "=" 50 раз
-print("="*50)
-# Выводим заголовок программы
-print("СИСТЕМА СОЗДАНИЯ ПЕРСОНАЖЕЙ RPG")
-# Выводим еще одну разделительную линию
-print("="*50)
-# Создаем объект класса CharacterBuilder
-# builder будет использоваться для построения персонажей
-builder = CharacterBuilder()
-# Создаем объект класса CharacterDirector
-# Передаем builder в конструктор директора
-# Director будет использовать builder для создания персонажей
-director = CharacterDirector(builder)
-# Выводим пустую строку (\n) и текст о создании воина
-# \n создает перенос строки для лучшего форматирования
-print("\n1. Создаем воина...")
-# Вызываем метод create_warrior() у директора
-# Передаем имя "Конан" для персонажа
-# Метод возвращает готового объекта Character
-# Результат сохраняем в переменную warrior
-warrior = director.create_warrior("Конан")
-# Выводим информацию о созданном воине в консоль
-# Вызывается метод __str__() у объекта warrior
-print(warrior)
-# Выводим пустую строку и текст о создании мага
-print("\n2. Создаем мага...")
-# Вызываем метод create_mage() у директора
-# Передаем имя "Гэндальф" для персонажа
-# Результат сохраняем в переменную mage
-mage = director.create_mage("Гэндальф")
-# Выводим информацию о созданном маге в консоль
-print(mage)
-# Выводим пустую строку и текст о создании лучника
-print("\n3. Создаем лучника...")
-# Вызываем метод create_archer() у директора
-# Передаем имя "Леголас" для персонажа
-# Результат сохраняем в переменную archer
-archer = director.create_archer("Леголас")
-# Выводим информацию о созданном лучнике в консоль
-print(archer)
-# Выводим пустую строку и текст о сохранении в JSON
-print("\n4. Сохраняем персонажей в JSON...")
-# Вызываем метод to_json() у объекта warrior
-# Метод сохраняет данные персонажа в файл "warrior.json"
-warrior.to_json("warrior.json")
-# Вызываем метод to_json() у объекта mage
-# Метод сохраняет данные персонажа в файл "mage.json"
-mage.to_json("mage.json")
-# Вызываем метод to_json() у объекта archer
-# Метод сохраняет данные персонажа в файл "archer.json"
-archer.to_json("archer.json")
-# Выводим пустую строку и текст о загрузке из JSON
-print("\n5. Загружаем из JSON...")
-# Импортируем класс Character из модуля character_builder.py
-# Импортируем здесь потому что класс нужен только для загрузки
-from character_builder import Character
-# Вызываем класс-метод from_json() у класса Character
-# Метод читает данные из файла "warrior.json"
-# Создает и возвращает новый объект Character
-# Результат сохраняем в переменную loaded_warrior
-loaded_warrior = Character.from_json("warrior.json")
-# Выводим информацию о загруженном персонаже
-# f-string позволяет вставлять переменные в строку через {}
-# loaded_warrior.name - имя персонажа
-# loaded_warrior.level - уровень персонажа
-print(f"Загружен: {loaded_warrior.name}, уровень {loaded_warrior.level}")
-# Выводим пустую строку и сообщение об успешном завершении
+import random
+
+#функция создания массива
+array = []
+def create_of_array():
+    for _ in range(6):
+        array.append(random.randint(0, 99000))
+create_of_array()
+print(f" вот он массив {array}")
+
+#функция сортировки
+#метод сорт
+def mehtod_sort():
+    arr = array.copy
+    arr = sorted(array)
+    list.sort(arr)
+    print(arr)
+    print(f"вот отсортированный массив {arr}")
+mehtod_sort()
+#метод пузырьковой сортировки
+def bubble_Sort():
+   #длинна массива
+   a = array[:]
+   n = len(array)
+   for i in range(n-1):
+       swapped = False
+       #если флажок swapped false
+       # 
+       # то продолжаем сравнивать индексы чисел и их сортировать
+       # и когда флажок становится true 
+       # то у нас сортировка остонавливается
+       # #
+       for z in range(n-1-i):
+           #сравниваем элементы массива по числам
+           #а флаг swapped проверяет было ли обмены
+           #в данном проходе.
+            if a[z] > a[z+1]: #если у нас левое больше правого то непоярдок
+               a[z], a[z+1] = a[z+1], a[z] #меняем местами кортежный swap
+               swapped = True #запомнили обмен был
+               print(f"после прохода {i+1} : {a}")
+            if not swapped:   #если обмена не было то у нас список отсортирован
+                break         #завершение
+print(array)
+bubble_Sort()
+#фунеция сортировки выбором
+def selection_sort(array):
+    #
+    # 
+    # данный блок работет так:
+    # сначада мы находим какой то наименьший элемент
+    # далее он меняется местами  с последним элементом в списке
+    # если у нас остались неотстортированные элементы то 
+    # у нас все вовращается заново#
+    #
+    
+    arr1 = array.copy #создаем переменную копируя туда массив
+    n = len(array)
+    swaps = 0
+    comps = 0
+
+    for i in range(n-1): #данная строка делает следующее вещи i граниац неотсортированной части 
+        minimum_index = i
+        for j in range(i+1, n): #ищем минимум в данной чсроке  в массиве
+            comps  += 1
+            if arr1[j] < arr1[minimum_index]: #если правая частьт меньше левой то  ставим индекс минимума
+                minimum_index = j
+        if minimum_index != i:
+           arr1[j], arr1[minimum_index] = arr1[minimum_index], arr1[j]
+           swaps +=1
+        return arr1, comps, swaps
+    
+result , comps , swaps = selection_sort(array)
+data = [array]
+print("Исходный массив: ", data[:10], "...")
+print("результат: ", result[:10], "...")
+print(f"Сравнений: {comps}, обменов: {swaps}")
+print("Совпадает с sorted():", result == sorted(data))
+
+selection_sort(array)    
