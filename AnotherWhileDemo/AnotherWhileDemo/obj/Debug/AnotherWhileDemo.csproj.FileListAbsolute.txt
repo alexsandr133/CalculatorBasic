@@ -1,0 +1,7 @@
+C:\Users\Alexsandr235_Lg_Gram\source\repos\AnotherWhileDemo\AnotherWhileDemo\bin\Debug\AnotherWhileDemo.exe.config
+C:\Users\Alexsandr235_Lg_Gram\source\repos\AnotherWhileDemo\AnotherWhileDemo\bin\Debug\AnotherWhileDemo.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\AnotherWhileDemo\AnotherWhileDemo\bin\Debug\AnotherWhileDemo.pdb
+C:\Users\Alexsandr235_Lg_Gram\source\repos\AnotherWhileDemo\AnotherWhileDemo\obj\Debug\AnotherWhileDemo.csproj.AssemblyReference.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\AnotherWhileDemo\AnotherWhileDemo\obj\Debug\AnotherWhileDemo.csproj.CoreCompileInputs.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\AnotherWhileDemo\AnotherWhileDemo\obj\Debug\AnotherWhileDemo.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\AnotherWhileDemo\AnotherWhileDemo\obj\Debug\AnotherWhileDemo.pdb
