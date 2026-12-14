@@ -1,0 +1,7 @@
+C:\Users\Alexsandr235_Lg_Gram\source\repos\whileDemo\whileDemo\bin\Debug\whileDemo.exe.config
+C:\Users\Alexsandr235_Lg_Gram\source\repos\whileDemo\whileDemo\bin\Debug\whileDemo.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\whileDemo\whileDemo\bin\Debug\whileDemo.pdb
+C:\Users\Alexsandr235_Lg_Gram\source\repos\whileDemo\whileDemo\obj\Debug\whileDemo.csproj.AssemblyReference.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\whileDemo\whileDemo\obj\Debug\whileDemo.csproj.CoreCompileInputs.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\whileDemo\whileDemo\obj\Debug\whileDemo.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\whileDemo\whileDemo\obj\Debug\whileDemo.pdb
