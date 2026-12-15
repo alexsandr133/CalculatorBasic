@@ -1,0 +1,7 @@
+C:\Users\Alexsandr235_Lg_Gram\source\repos\DoWhileDemo\DoWhileDemo\bin\Debug\DoWhileDemo.exe.config
+C:\Users\Alexsandr235_Lg_Gram\source\repos\DoWhileDemo\DoWhileDemo\bin\Debug\DoWhileDemo.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\DoWhileDemo\DoWhileDemo\bin\Debug\DoWhileDemo.pdb
+C:\Users\Alexsandr235_Lg_Gram\source\repos\DoWhileDemo\DoWhileDemo\obj\Debug\DoWhileDemo.csproj.AssemblyReference.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\DoWhileDemo\DoWhileDemo\obj\Debug\DoWhileDemo.csproj.CoreCompileInputs.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\DoWhileDemo\DoWhileDemo\obj\Debug\DoWhileDemo.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\DoWhileDemo\DoWhileDemo\obj\Debug\DoWhileDemo.pdb
