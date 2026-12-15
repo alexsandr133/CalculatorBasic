@@ -1,0 +1,7 @@
+C:\Users\Alexsandr235_Lg_Gram\source\repos\Zadanie1\Zadanie1\bin\Debug\Zadanie1.exe.config
+C:\Users\Alexsandr235_Lg_Gram\source\repos\Zadanie1\Zadanie1\bin\Debug\Zadanie1.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\Zadanie1\Zadanie1\bin\Debug\Zadanie1.pdb
+C:\Users\Alexsandr235_Lg_Gram\source\repos\Zadanie1\Zadanie1\obj\Debug\Zadanie1.csproj.AssemblyReference.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\Zadanie1\Zadanie1\obj\Debug\Zadanie1.csproj.CoreCompileInputs.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\Zadanie1\Zadanie1\obj\Debug\Zadanie1.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\Zadanie1\Zadanie1\obj\Debug\Zadanie1.pdb
