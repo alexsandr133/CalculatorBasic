@@ -1,0 +1,7 @@
+C:\Users\Alexsandr235_Lg_Gram\source\repos\GotDemo\GotDemo\bin\Debug\GotDemo.exe.config
+C:\Users\Alexsandr235_Lg_Gram\source\repos\GotDemo\GotDemo\bin\Debug\GotDemo.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\GotDemo\GotDemo\bin\Debug\GotDemo.pdb
+C:\Users\Alexsandr235_Lg_Gram\source\repos\GotDemo\GotDemo\obj\Debug\GotDemo.csproj.AssemblyReference.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\GotDemo\GotDemo\obj\Debug\GotDemo.csproj.CoreCompileInputs.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\GotDemo\GotDemo\obj\Debug\GotDemo.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\GotDemo\GotDemo\obj\Debug\GotDemo.pdb
