@@ -1,0 +1,7 @@
+C:\Users\Alexsandr235_Lg_Gram\source\repos\TryCathDemo\TryCathDemo\bin\Debug\TryCathDemo.exe.config
+C:\Users\Alexsandr235_Lg_Gram\source\repos\TryCathDemo\TryCathDemo\bin\Debug\TryCathDemo.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\TryCathDemo\TryCathDemo\bin\Debug\TryCathDemo.pdb
+C:\Users\Alexsandr235_Lg_Gram\source\repos\TryCathDemo\TryCathDemo\obj\Debug\TryCathDemo.csproj.AssemblyReference.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\TryCathDemo\TryCathDemo\obj\Debug\TryCathDemo.csproj.CoreCompileInputs.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\TryCathDemo\TryCathDemo\obj\Debug\TryCathDemo.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\TryCathDemo\TryCathDemo\obj\Debug\TryCathDemo.pdb
