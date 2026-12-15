@@ -1,0 +1,7 @@
+C:\Users\Alexsandr235_Lg_Gram\source\repos\ForDemoTwo\ForDemoTwo\bin\Debug\ForDemoTwo.exe.config
+C:\Users\Alexsandr235_Lg_Gram\source\repos\ForDemoTwo\ForDemoTwo\bin\Debug\ForDemoTwo.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\ForDemoTwo\ForDemoTwo\bin\Debug\ForDemoTwo.pdb
+C:\Users\Alexsandr235_Lg_Gram\source\repos\ForDemoTwo\ForDemoTwo\obj\Debug\ForDemoTwo.csproj.AssemblyReference.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\ForDemoTwo\ForDemoTwo\obj\Debug\ForDemoTwo.csproj.CoreCompileInputs.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\ForDemoTwo\ForDemoTwo\obj\Debug\ForDemoTwo.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\ForDemoTwo\ForDemoTwo\obj\Debug\ForDemoTwo.pdb
