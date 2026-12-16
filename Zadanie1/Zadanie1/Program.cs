@@ -24,7 +24,7 @@ namespace Zadanie1
              * цикл while true
              * 
             */
-            int number=0;
+            int number;
             string Message,answer;
             MessageBox.Show("Начало выполнения программы!");
             while(true){
@@ -36,39 +36,9 @@ namespace Zadanie1
                 );
                 if(answer == "да")
                 {
-                    try
-                    {
-                        MessageBox.Show("введите пожалуйста число");
-                        Double.Parse(
-                        Interaction.InputBox(
-                        "введите число",
-                        "число"
-                        )
-                        );
-                        if (number%3==0 || number %7 == 0)
-                        {
-                            MessageBox.Show("ваше число делиться на данные числа");
-                        }
-                        else
-                        {
-                            MessageBox.Show("ваше число не делиться ");
-                        }
-
-                        Message = "да это было число";
-                        MessageBox.Show(Message);
-                       
-                    }
-                    catch
-                    {
-                        MessageBox.Show(
-                        "Ошибка надо было ввести число",
-                        "введите по новой число",
-                        MessageBoxButtons.OKCancel,
-                        MessageBoxIcon.Warning
-                        );
-                    }
-                    
+                    MessageBox.Show("Продолжение следует");   
                 }
+
                 else
                 {
                     MessageBox.Show("вы не ввели число");
@@ -76,7 +46,39 @@ namespace Zadanie1
                     break;
 
                 }
-                
+                try
+                {
+                    MessageBox.Show("введите пожалуйста число");
+                      number = (int)Double.Parse(
+                      Interaction.InputBox(
+                      "введите число",
+                      "число"
+                     )
+                     );
+
+                    if ((number % 3 == 0) && (number % 7 == 0))
+                    {
+                        MessageBox.Show("ваше число делиться на данные числа");
+                    }
+                    else
+                    {
+                        MessageBox.Show("ваше число не делиться ");
+                    }
+
+                    Message = "да это было число";
+                    MessageBox.Show(Message);
+
+                }
+                catch
+                {
+                    MessageBox.Show(
+                    "Ошибка надо было ввести число",
+                    "введите по новой число",
+                    MessageBoxButtons.OKCancel,
+                    MessageBoxIcon.Warning
+                    );
+                }
+
             }
         }
     }
