@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/Элементы решения/">
     <File Path="Class1.cs" />
+    <File Path="Class2.cs" />
   </Folder>
-  <Project Path="Zadanie1/Zadanie1.csproj" />
+  <Project Path="Zadanie1/Zadanie1.csproj" Id="4f36ed2b-968a-47fd-b6be-42610fbae0eb" />
 </Solution>
