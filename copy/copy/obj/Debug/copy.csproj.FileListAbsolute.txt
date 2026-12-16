@@ -1,0 +1,7 @@
+C:\Users\Alexsandr235_Lg_Gram\source\repos\copy\copy\bin\Debug\copy.exe.config
+C:\Users\Alexsandr235_Lg_Gram\source\repos\copy\copy\bin\Debug\copy.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\copy\copy\bin\Debug\copy.pdb
+C:\Users\Alexsandr235_Lg_Gram\source\repos\copy\copy\obj\Debug\copy.csproj.AssemblyReference.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\copy\copy\obj\Debug\copy.csproj.CoreCompileInputs.cache
+C:\Users\Alexsandr235_Lg_Gram\source\repos\copy\copy\obj\Debug\copy.exe
+C:\Users\Alexsandr235_Lg_Gram\source\repos\copy\copy\obj\Debug\copy.pdb
